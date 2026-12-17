@@ -8,11 +8,13 @@ Nothing to install and no account. Use Safari on an iPad, ideally with an Apple 
 
 ## Two minutes, if that is all you have
 
-1. Open the link above on the iPad. A notebook opens with a proof beside it.
+1. Open the link above on the iPad. A notebook opens with the sidebar already showing a proof, *One number is at least the mean*.
 2. Press **Next** in the sidebar a few times. Watch the goal, the gap and the known facts change.
 3. Tap a known fact to see what it means and which step it came from.
-4. Tap **Proof map** to see the whole proof at once, and **Picture** for an example that follows the steps.
-5. Write something on the page, then scribble quickly back and forth over it to erase it.
+4. Tap **Proof map** to see the whole proof at once, and **Picture** for an example that follows the steps (from step 9 on).
+5. Write something on the page with the pen, then scribble quickly back and forth over it to erase it.
+
+With one more minute: the "..." button in the sidebar switches between four designs of it. Which one reads best is an open question.
 
 ## Short on time? Let your AI explain it
 
@@ -64,14 +66,15 @@ The link's choice counts the first time only. After that it returns to the same 
 
 **The "..." button** in the sidebar switches between four designs: Focus (the default), Bridge, Story and Dock (along the bottom). It also sets the week of the class: words taught in earlier weeks are then no longer explained.
 
-**Resize** by dragging the small grey handle on the sidebar's edge. Double-tap it for the usual size.
+**Resize** by dragging the small grey handle in the middle of the sidebar's left edge (its top edge in the Dock design). Double-tap it for the usual size.
 
 ## Writing
 
 - **Tools** at the top: lasso, pen, eraser, laser pointer. The bar below them has the highlighter, sizes and colours. Tap a selected size or colour to change it.
 - **Pens:** fountain, ballpoint and brush, behind the small arrow on the pen.
+- **Eraser:** either only the part you touch (Precise) or the whole stroke. Tap the eraser again for its options.
 - **Straight lines and shapes:** draw one and hold still at the end without lifting.
-- **Scribble to erase:** with the pen, go quickly back and forth over writing, highlights or shapes, at least four times. Whole strokes go. Slow strokes stay. What will be erased turns red first. It can be switched off at the pen's small arrow.
+- **Scribble to erase:** with the pen tool chosen, go quickly back and forth over writing, highlights or shapes, at least four times, about as fast as when scratching something out. Whole strokes go. Slow strokes stay. What will be erased turns red first. It can be switched off at the pen's small arrow.
 - **Undo** with a two-finger tap, **redo** with a three-finger tap, or use the arrows at the top left.
 - **Scroll** with one finger, **zoom** by pinching, fit the page with a two-finger double tap. Fingers do not draw unless "Draw with finger" is on in Settings.
 - **Lasso:** circle something to move, resize, recolour, copy or delete it.
@@ -98,7 +101,7 @@ Notes are stored only on the device. There is no account, no server and no track
 
 | Problem | Try |
 |---|---|
-| The page stays empty | Update iPadOS, then open the link in Safari itself, not inside a mail app |
+| The page stays empty | It needs iPadOS 16.4 or newer. Open the link in Safari itself, not inside a mail app |
 | A finger scrolls but does not write | That is intended. Turn on "Draw with finger" in Settings if you have no Pencil |
 | Something was erased by accident | Tap with two fingers to undo |
 | No Picture button | That proof has none; the mean proof has |

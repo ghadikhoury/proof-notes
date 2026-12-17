@@ -12,6 +12,9 @@
     <link rel="apple-touch-icon" href="/proof-notes/icons/icon-180.png" />
     <link rel="icon" href="/proof-notes/icons/icon.svg" type="image/svg+xml" />
     <title>Proof Notes</title>
+    <meta name="description" content="A handwriting notebook for the iPad with a sidebar that follows a proof one step at a time. Guide: https://ghadikhoury.github.io/proof-notes/llms.txt" />
+    <meta property="og:title" content="Proof Notes" />
+    <meta property="og:description" content="A handwriting notebook for the iPad with a sidebar that follows a proof one step at a time." />
     <script type="module" crossorigin src="/proof-notes/assets/index-DcrbA1U2.js"></script>
     <link rel="modulepreload" crossorigin href="/proof-notes/assets/geometry-CzWNAUcs.js">
     <link rel="modulepreload" crossorigin href="/proof-notes/assets/doc-CyCQWe5Y.js">
@@ -19,11 +22,18 @@
     <link rel="stylesheet" crossorigin href="/proof-notes/assets/index-C4c9tF49.css">
   <script id="vite-plugin-pwa:register-sw" src="/proof-notes/registerSW.js"></script></head>
   <body>
-    <div id="root"></div>
-    <noscript>
-      Proof Notes is a handwriting notebook for the iPad with a sidebar that follows a proof step by step. It needs
-      JavaScript to run. The complete guide, for people and for AI assistants, is at
-      <a href="https://ghadikhoury.github.io/proof-notes/llms.txt">https://ghadikhoury.github.io/proof-notes/llms.txt</a>.
-    </noscript>
+    <!-- Replaced as soon as the app starts. It is for slow connections, for readers that do not run scripts, and
+         for AI assistants that are given only this link. It appears after a moment, so it never flashes. -->
+    <div id="root">
+      <style>@keyframes boot{to{opacity:1}}.boot{color:#3b4250;opacity:0;max-width:34em;margin:18vh auto;padding:0 24px;font:17px/1.5 -apple-system,sans-serif;animation:.3s 2.5s forwards boot}</style>
+      <main class="boot">
+        <h1>Proof Notes</h1>
+        <p>A handwriting notebook for the iPad with a sidebar that follows a proof one step at a time. Opening…</p>
+        <p>
+          The complete guide, for people and for AI assistants helping them:
+          <a href="https://ghadikhoury.github.io/proof-notes/llms.txt">https://ghadikhoury.github.io/proof-notes/llms.txt</a>
+        </p>
+      </main>
+    </div>
   </body>
 </html>

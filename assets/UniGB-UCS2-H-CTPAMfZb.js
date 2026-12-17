@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/UniGB-UCS2-H-D7xzRvZN.bcmap`;export{e as default};

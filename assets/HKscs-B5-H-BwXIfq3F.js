@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/HKscs-B5-H-CXbBbq6g.bcmap`;export{e as default};

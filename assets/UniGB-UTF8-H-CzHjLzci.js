@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/UniGB-UTF8-H-EROft1ro.bcmap`;export{e as default};

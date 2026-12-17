@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/FoxitFixed-Dyd5Nipw.pfb`;export{e as default};

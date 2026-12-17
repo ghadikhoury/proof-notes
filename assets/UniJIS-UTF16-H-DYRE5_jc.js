@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/UniJIS-UTF16-H-BlDDPdCK.bcmap`;export{e as default};

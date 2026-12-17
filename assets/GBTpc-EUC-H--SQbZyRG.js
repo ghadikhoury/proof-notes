@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/GBTpc-EUC-H-DnIh5WJ3.bcmap`;export{e as default};

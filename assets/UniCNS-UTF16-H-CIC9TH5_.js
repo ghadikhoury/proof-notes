@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/UniCNS-UTF16-H-Bw0JKgCq.bcmap`;export{e as default};

@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/FoxitSerif-qbgiDIe-.pfb`;export{e as default};

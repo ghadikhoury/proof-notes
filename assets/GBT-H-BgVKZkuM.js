@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/GBT-H-DL9h-WkS.bcmap`;export{e as default};

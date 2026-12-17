@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/LiberationSans-Bold-BPt4bU5Z.ttf`;export{e as default};

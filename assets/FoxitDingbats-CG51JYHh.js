@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/FoxitDingbats-BaQLufoW.pfb`;export{e as default};

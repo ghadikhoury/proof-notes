@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/FoxitFixedBoldItalic-BqlXQ_Yv.pfb`;export{e as default};

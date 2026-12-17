@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/jbig2-BUnLb-NU.wasm`;export{e as default};

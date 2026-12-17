@@ -1,0 +1,1 @@
+var e=`/proof-notes/assets/LiberationSans-Italic-5QhGB3P9.ttf`;export{e as default};

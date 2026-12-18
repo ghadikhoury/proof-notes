@@ -38,10 +38,12 @@ In a lecture, students lose track of a proof: what is known, what is only assume
 
 ## The proof sidebar
 
-The panel button at the top right opens and closes it. On this site there are two proofs; tap the proof's title to switch:
+The panel button at the top right opens and closes it. On this site there are four proofs; tap the proof's title to switch:
 
 - *One number is at least the mean*: induction with two cases, 25 steps, with pictures. Link: `?try`
 - *The square root of 2 is irrational*: by contradiction, 15 steps. Link: `?try=sqrt-two`
+- *Postage with 4-cent and 5-cent stamps*: strong induction with four base cases, 15 steps. Link: `?try=stamps`
+- *The Erdős-Szekeres theorem*: pigeonhole and two cases, 17 steps. Link: `?try=erdos-szekeres`
 
 The link's choice counts the first time only. After that it returns to the same notebook, so switch by the title.
 
@@ -79,6 +81,14 @@ The link's choice counts the first time only. After that it returns to the same 
 - **Scroll** with one finger, **zoom** by pinching, fit the page with a two-finger double tap. Fingers do not draw unless "Draw with finger" is on in Settings.
 - **Lasso:** circle something to move, resize, recolour, copy or delete it.
 
+## Following handwriting (experimental, off until turned on)
+
+The next version follows the writing: as a proof is written by hand, the sidebar moves to the step being written. Its parts are in this app, all off at first:
+
+1. **Settings → Show lines (V3).** Each line of handwriting gets a box while it is written: dashed while writing, solid after a one-second pause. This works here.
+2. **Settings → Read lines (V3).** Each finished line is read (by Claude or by Mathpix) and the text is shown under its box. The reader runs on a computer, and this site does not have one yet, so here the boxes say "no reader here". With the reader running (a demo can be arranged), a line is read in about 1 to 2 seconds.
+3. **Proof sidebar "..." menu → Follow my writing.** The read lines are matched against every step of the prepared proofs; the sidebar opens the proof being written and moves to the step being written. The arrows still work and take over.
+
 ## Pages, files and presenting
 
 - The house at the top left goes to the library. There you make notebooks, import a PDF to write on, and open Settings.
@@ -89,12 +99,12 @@ The link's choice counts the first time only. After that it returns to the same 
 
 ## Privacy
 
-Notes are stored only on the device. There is no account, no server and no tracking, and nothing that is written gets uploaded. Clearing Safari's website data deletes the notes, so export a backup (`.proofnotes`) or a PDF of anything important.
+Notes are stored only on the device. There is no account, no server and no tracking, and nothing that is written gets uploaded. (Where a reader is running, "Read lines" sends a picture of each finished line to it; on this site there is none.) Clearing Safari's website data deletes the notes, so export a backup (`.proofnotes`) or a PDF of anything important.
 
 ## What it does not do yet
 
-- It does not read handwriting. The sidebar moves when you press Next, not when you write.
-- The two proofs here were prepared beforehand. A typed proof can be turned into a sidebar automatically, but that happens outside this app.
+- On this site it does not read handwriting yet: that needs the reader on a computer (see "Following handwriting"). Here the sidebar moves when you press Next.
+- The four proofs here were prepared beforehand. A typed proof can be turned into a sidebar automatically, but that happens outside this app.
 - Every step of these proofs was checked with Lean, a program that verifies mathematical reasoning. The wording and the pictures come from an AI, so they can still be unclear or wrong. Please say so if they are.
 
 ## If something goes wrong

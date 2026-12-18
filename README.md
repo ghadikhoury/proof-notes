@@ -73,10 +73,10 @@ The link's choice counts the first time only. After that it returns to the same 
 ## Writing
 
 - **Tools** at the top: lasso, pen, eraser, laser pointer. The bar below them has the highlighter, sizes and colours. Tap a selected size or colour to change it.
-- **Pens:** fountain, ballpoint and brush, behind the small arrow on the pen.
-- **Eraser:** either only the part you touch (Precise) or the whole stroke. Tap the eraser again for its options.
+- **Pens and stabilization:** fountain, ballpoint and brush, plus a **Stroke stabilization** slider (0–100%, off by default) behind the small arrow on the pen.
+- **Eraser:** **Whole stroke** (the default) or only the part you touch (**Precise**). Tap the eraser again for its options.
 - **Straight lines and shapes:** draw one and hold still at the end without lifting.
-- **Scribble to erase:** with the pen tool chosen, go quickly back and forth over writing, highlights or shapes, at least four times, about as fast as when scratching something out. Whole strokes go. Slow strokes stay. What will be erased turns red first. It can be switched off at the pen's small arrow.
+- **Scribble to erase:** with the pen tool chosen, go quickly back and forth over writing, highlights or shapes, at least four times, about as fast as when scratching something out. What turns red stays red and is erased when you lift the pen; slow strokes and writing stay ink. It can be switched off at the pen's small arrow.
 - **Undo** with a two-finger tap, **redo** with a three-finger tap, or use the arrows at the top left.
 - **Scroll** with one finger, **zoom** by pinching, fit the page with a two-finger double tap. Fingers do not draw unless "Draw with finger" is on in Settings.
 - **Lasso:** circle something to move, resize, recolour, copy or delete it.

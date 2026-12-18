@@ -14,7 +14,7 @@ Nothing to install and no account. Use Safari on an iPad, ideally with an Apple 
 4. Tap **Proof map** to see the whole proof at once, and **Picture** for an example that follows the steps (from step 9 on).
 5. Write something on the page with the pen, then scribble quickly back and forth over it to erase it.
 
-With one more minute: the "..." button in the sidebar switches between four designs of it. Which one reads best is an open question.
+To try the proof yourself, open **… in the proof sidebar → Study mode**. Write the next step on the page before tapping **Reveal step**. The same menu lets you compare four sidebar layouts.
 
 ## Short on time? Let your AI explain it
 
@@ -70,6 +70,18 @@ The link's choice counts the first time only. After that it returns to the same 
 
 **Resize** by dragging the small grey handle in the middle of the sidebar's left edge (its top edge in the Dock design). Double-tap it for the usual size.
 
+### Study mode
+
+Use **… → Study mode** in the proof sidebar to pause before each next step. Keep the current goal, assumptions and known facts in view while you work on the page. **Hint**, when available, shows a question about the current gap. **Reveal step** shows the prepared step and its reason when one is provided. Your handwriting stays on the page. There is no grading.
+
+The proof map, picture, slider and automatic progression stay out of the way during practice. To bring them back, turn off Study mode. **Highlight changes** in the same menu controls the brief emphasis on new assumptions, facts and changes of goal.
+
+## Annotations
+
+Hold a finger near the page margin or circle handwriting with **Lasso** and choose **Annotate**. Pick **Question**, **Important**, **Review later**, **Potential mistake**, **Insight** or **Office hours**. You decide what to flag. Tap a marker to add a comment, change its category, resolve it or delete it.
+
+The inbox beside the presentation button lists annotations for this notebook. Filter by status or category, tap an entry to jump to the writing and tap **Return** to go back. The eye hides or shows markers. Backups include annotations. PDF exports leave them out.
+
 ## Writing
 
 - **Tools** at the top: lasso, pen, eraser, laser pointer. The bar below them has the highlighter, sizes and colours. Tap a selected size or colour to change it.
@@ -114,5 +126,5 @@ Notes are stored only on the device. There is no account, no server and no track
 | The page stays empty | It needs iPadOS 16.4 or newer. Open the link in Safari itself, not inside a mail app |
 | A finger scrolls but does not write | That is intended. Turn on "Draw with finger" in Settings if you have no Pencil |
 | Something was erased by accident | Tap with two fingers to undo |
-| No Picture button | That proof has none; the mean proof has |
+| No Picture button | Check whether Study mode is on. Only some proofs have pictures. |
 | The sidebar is gone | Tap the panel button at the top right |
